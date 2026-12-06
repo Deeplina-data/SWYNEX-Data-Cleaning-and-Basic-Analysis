@@ -1,6 +1,5 @@
 # SWYNEX-Data-Cleaning-and-Basic-Analysis
 Data Cleaning and Basic Analysis using Python on the GSE2034 Breast Cancer dataset
-# SWYNEX – Data Cleaning and Basic Analysis
 
 ## Project Overview
 This project focuses on data cleaning, statistical analysis, and visualization using Python. The GSE2034 Breast Cancer dataset from NCBI GEO was used.
